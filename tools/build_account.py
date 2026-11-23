@@ -16,10 +16,10 @@ EN = {
     "h1": "Your account",
     "intro": "Sign in with the email and password you use in the Peaklip app.",
     "email": "Email", "password": "Password", "signin": "Sign in",
-    "noacct": 'No account yet? <a href="./">Download Peaklip</a> and create one in the app (that\'s also where the free trial starts). Forgot your password? Use “Forgot password?” in the app.',
+    "noacct": 'No account yet? <a href="./">Download Peaklip</a> and create one in the app (your 10 free clips come with it). Forgot your password? Use “Forgot password?” in the app.',
     "privacy": "Signing in here keeps a sign-in key in this browser tab only, until you close it or sign out. No cookies.",
     "signout": "Sign out", "plan": "Plan", "buy_h": "Choose a plan",
-    "buy_note": "The free trial (3 days, 10 clips) starts in the Peaklip app only. Buying here starts the paid plan straight away. Prices in US dollars; taxes are added where required. Payments are handled by Creem — Peaklip never sees your card.",
+    "buy_note": "Your 10 free clips come with your account in the Peaklip app. Buying here starts the paid plan straight away. Prices in US dollars; taxes are added where required. Payments are handled by Creem — Peaklip never sees your card.",
     "history": "Credit history", "when": "Date", "change": "Change", "balance": "Balance", "what": "Details",
     "nohistory": "No history yet.",
     "del_h": "Delete my account",
@@ -37,10 +37,10 @@ AR = {
     "h1": "حسابك",
     "intro": "سجّل الدخول بالبريد وكلمة المرور اللذين تستخدمهما في تطبيق Peaklip.",
     "email": "البريد الإلكتروني", "password": "كلمة المرور", "signin": "تسجيل الدخول",
-    "noacct": 'ليس لديك حساب؟ <a href="./">نزّل Peaklip</a> وأنشئ حساباً من التطبيق (ومن هناك تبدأ التجربة المجانية أيضاً). نسيت كلمة المرور؟ استخدم «نسيت كلمة المرور؟» في التطبيق.',
+    "noacct": 'ليس لديك حساب؟ <a href="./">نزّل Peaklip</a> وأنشئ حساباً من التطبيق (وتأتي معه مقاطعك العشرة المجانية). نسيت كلمة المرور؟ استخدم «نسيت كلمة المرور؟» في التطبيق.',
     "privacy": "تسجيل الدخول هنا يحفظ مفتاح الدخول في علامة التبويب هذه فقط، حتى تغلقها أو تسجّل الخروج. بلا ملفات تعريف ارتباط.",
     "signout": "تسجيل الخروج", "plan": "الخطة", "buy_h": "اختر خطة",
-    "buy_note": "التجربة المجانية (3 أيام، 10 مقاطع) تبدأ من تطبيق Peaklip فقط. الشراء من هنا يبدأ الخطة المدفوعة مباشرة. الأسعار بالدولار الأمريكي، وتُضاف الضرائب حيث يلزم. يتولى Creem المدفوعات — ولا يرى Peaklip بطاقتك أبداً.",
+    "buy_note": "مقاطعك العشرة المجانية تأتي مع حسابك في تطبيق Peaklip. الشراء من هنا يبدأ الخطة المدفوعة مباشرة. الأسعار بالدولار الأمريكي، وتُضاف الضرائب حيث يلزم. يتولى Creem المدفوعات — ولا يرى Peaklip بطاقتك أبداً.",
     "history": "سجل الرصيد", "when": "التاريخ", "change": "التغيير", "balance": "الرصيد", "what": "التفاصيل",
     "nohistory": "لا يوجد سجل بعد.",
     "del_h": "حذف حسابي",
@@ -84,7 +84,7 @@ PAGE = """<!doctype html>
     @media (max-width: 760px) {{ .account .plans {{ grid-template-columns: 1fr; }} }}
     details.danger summary {{ cursor: pointer; color: #FF7A7A; font-weight: 600; }}
   </style>
-  <script src="{base}assets/account.js?v=4" defer></script>
+  <script src="{base}assets/account.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">{skip}</a>
